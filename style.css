@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik+Distressed&display=swap');
+
+
+h1 {
+  font-family: "Rubik Distressed", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 2.5rem;
+  color: #2a7f62;
+  margin-bottom: 20px;
+}
+#factDisplay {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  max-width: 600px;
+  line-height: 1.5;
+  color: #333;
+  text-align: center;
+}
+body {
+  background: linear-gradient(to bottom, #f0f8ff, #297e42);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+.fade {
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out;
+}
+
+.fade.show {
+  opacity: 1;
+}
+button {
+  padding: 10px 20px;
+  font-size: 1.2rem;
+  background-color: #ffcc00; /* yellow, fun vibe */
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.2s;
+}
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+
+button:hover {
+  background-color: #ffdd33;
+  transform: scale(1.05);
+}
+
